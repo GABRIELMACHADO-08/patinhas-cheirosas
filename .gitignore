@@ -1,0 +1,16 @@
+# só o site vai para o GitHub; rascunhos e versões antigas ficam no computador
+.claude/
+audio/
+ferramentas/
+versoes/
+versao-1.html
+img/logo.png
+img/corgi.png
+img/pets/dados.js
+img/pets/collie*
+img/pets/golden*
+img/pets/husky*
+img/pets/pastor*
+img/pets/pug*
+img/pets/shihtzu*
+img/pets/spitz*

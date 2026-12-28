@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="sem-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patinhas Cheirosas | Banho e tosa para cães e gatos em Estância Velha</title>
+<meta name="description" content="Banho e tosa para cães e gatos, com calma, capricho e propósito, no Lago Azul, em Estância Velha/RS. Conheça a Patinhas Cheirosas.">
+<meta name="theme-color" content="#F4BFC4">
+<meta property="og:title" content="Patinhas Cheirosas">
+<meta property="og:description" content="Banho e tosa para cães e gatos, com calma, capricho e propósito, em Estância Velha/RS.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cg fill='%235B2C35'%3E%3Cellipse cx='20' cy='27' rx='10' ry='8.500'/%3E%3Ccircle cx='7' cy='17' r='4.500'/%3E%3Ccircle cx='15' cy='9' r='4.800'/%3E%3Ccircle cx='25' cy='9' r='4.800'/%3E%3Ccircle cx='33' cy='17' r='4.500'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<script>document.documentElement.className = "js"; setTimeout(function () { document.documentElement.classList.add("entrou"); }, 9000);</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Patinhas Cheirosas","telephone":"+55 51 99844-1026","address":{"@type":"PostalAddress","streetAddress":"Rua Holanda, 221, Lago Azul","addressLocality":"Estância Velha","addressRegion":"RS","addressCountry":"BR"}}
+</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <g id="pata"><ellipse cy="9" rx="13" ry="11"/><circle cx="-16" cy="-4" r="5.500"/><circle cx="-6" cy="-13" r="6"/><circle cx="6" cy="-13" r="6"/><circle cx="16" cy="-4" r="5.500"/></g>
+  </defs>
+</svg>
+
+<div class="carregando" id="carregando" role="status" aria-live="polite">
+  <div class="banheira"><span class="agua"></span><b id="porcento">0%</b></div>
+  <p>Enchendo a banheira</p>
+</div>
+
+<a class="pular" href="#cuidado">Ir para o conteúdo</a>
+
+<header class="topo" id="topo">
+  <a class="marca" href="#inicio">Patinhas Cheirosas</a>
+  <nav aria-label="Principal">
+    <a href="#lavagem">Banho</a>
+    <a href="#cuidado">Cuidado</a>
+    <a href="#proposito">Propósito</a>
+    <a href="#fotos">Fotos</a>
+  </nav>
+  <div class="topo-acoes">
+    <button type="button" class="som" id="som" aria-pressed="true">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path class="onda" d="M16 9a4.500 4.500 0 0 1 0 6M18.500 6.500a8 8 0 0 1 0 11"/><path class="xis" d="M16.500 9.500l5 5M21.500 9.500l-5 5"/></svg>
+      <span>Som ligado</span>
+    </button>
+    <a class="btn mini" data-som="clique" target="_blank" rel="noopener" href="https://wa.me/5551998441026?text=Ol%C3%A1!%20Conheci%20a%20Patinhas%20Cheirosas%20pelo%20site%20e%20gostaria%20de%20saber%20mais."><span>WhatsApp</span></a>
+  </div>
+</header>
+
+<main>
+  <!-- ===================== ABERTURA ===================== -->
+  <section class="abertura" id="inicio">
+    <div class="cena" id="cena"></div>
+    <div class="palco-nome">
+      <h1 aria-label="Patinhas Cheirosas"><span class="linha" aria-hidden="true">Patinhas</span><span class="linha" aria-hidden="true">Cheirosas</span></h1>
+    </div>
+    <div class="apresenta">
+      <p>Banho e tosa para cães e gatos, com calma, capricho e muito carinho, em Estância Velha.</p>
+      <div class="acoes">
+        <a class="btn" data-som="clique" target="_blank" rel="noopener" href="https://wa.me/5551998441026?text=Ol%C3%A1!%20Quero%20marcar%20um%20banho%20para%20meu%20pet%20na%20Patinhas%20Cheirosas."><span>Marcar um banho</span><svg viewBox="-24 -22 48 46" aria-hidden="true"><use href="#pata"/></svg></a>
+        <a class="btn claro" data-som="bolha" href="#cuidado"><span>Ver o cuidado</span></a>
+      </div>
+    </div>
+  </section>
+
+  <canvas class="espuma" id="espuma" aria-hidden="true"></canvas>
+
+  <!-- ===================== MANIFESTO ===================== -->
+  <section class="manifesto" id="manifesto">
+    <div class="trilha" id="trilha" aria-hidden="true"></div>
+    <p class="acende" id="acende">Cuidado bom a gente percebe no toque, no cheiro e no jeito feliz que o pet volta para casa.</p>
+    <ul class="promessas">
+      <li>
+        <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 24h44v9H10zM14 33v18M22 33v14M30 33v18M38 33v14M46 33v18M54 33v14"/></svg>
+        <h2>Sem pressa</h2><p>Cada pet tem seu tempo. Os mais tímidos ganham conversa, pausa e paciência.</p>
+      </li>
+      <li>
+        <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 52C14 41 8 32 8 23c0-7 5-12 12-12 5 0 9 3 12 8 3-5 7-8 12-8 7 0 12 5 12 12 0 9-6 18-24 29z"/></svg>
+        <h2>Com mão leve</h2><p>Do primeiro enxágue à última escovada, o conforto do pet vem antes de tudo.</p>
+      </li>
+      <li>
+        <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6l6 19 19 7-19 7-6 19-6-19-19-7 19-7zM52 8v10M47 13h10"/></svg>
+        <h2>Até o último detalhe</h2><p>Orelha, unha, focinho, entre os dedinhos. É ali que o capricho aparece.</p>
+      </li>
+    </ul>
+    <div class="acoes centro">
+      <a class="btn" data-som="clique" target="_blank" rel="noopener" href="https://wa.me/5551998441026?text=Ol%C3%A1!%20Quero%20esse%20cuidado%20para%20o%20meu%20pet.%20Como%20funciona%3F"><span>Quero esse cuidado</span><svg viewBox="-24 -22 48 46" aria-hidden="true"><use href="#pata"/></svg></a>
+    </div>
+  </section>
+
+  <!-- ===================== LAVAGEM (rolar para lavar) ===================== -->
+  <section class="lavagem" id="lavagem" aria-labelledby="titulo-lavagem">
+    <div class="fixo" id="lavar">
+      <div class="limpo">
+        <div class="texto">
+          <h2 id="titulo-lavagem"><span>Chega sujinho,</span> <span>sai cheiroso</span></h2>
+          <p>Banho e tosa no tempo de cada pet, até o pelo ficar macio, leve e perfumado.</p>
+          <a class="btn" data-som="clique" target="_blank" rel="noopener" href="https://wa.me/5551998441026?text=Ol%C3%A1!%20Meu%20pet%20est%C3%A1%20precisando%20de%20um%20banho.%20Quais%20hor%C3%A1rios%20voc%C3%AAs%20t%C3%AAm%3F"><span>Marcar o banho</span><svg viewBox="-24 -22 48 46" aria-hidden="true"><use href="#pata"/></svg></a>
+        </div>
+        <figure class="resultado">
+          <img src="img/fotos/spitz-gamer.webp" width="676" height="902" loading="lazy" alt="Spitz alemão de pelo claro e volumoso, sorrindo, com bandana azul">
+          <figcaption>Cliente de verdade, fresquinho do banho</figcaption>
+          <i class="brilho b1"></i><i class="brilho b2"></i><i class="brilho b3"></i><i class="brilho b4"></i>
+        </figure>
+      </div>
+      <canvas class="sujeira" id="sujeira" aria-hidden="true"></canvas>
+      <p class="susto" id="susto" aria-hidden="true">Alguém voltou do passeio assim?</p>
+      <div class="esponja" id="esponja" aria-hidden="true">
+        <svg viewBox="0 0 160 120"><path d="M12 54q-6 8-4 22l3 16q4 18 22 18h94q18 0 22-18l3-16q2-14-4-22z" fill="#D9854B"/><path d="M27 26q14-7 27-2t27-3 27 3 26 0q18 5 18 23l-4 30q-3 16-21 16H34q-18 0-21-16L9 47q0-17 18-21z" fill="#F6B581"/><g fill="#DE9157"><ellipse cx="42" cy="50" rx="8" ry="6"/><ellipse cx="73" cy="41" rx="5" ry="4"/><ellipse cx="102" cy="55" rx="9" ry="7"/><ellipse cx="128" cy="44" rx="5" ry="4"/><ellipse cx="62" cy="70" rx="7" ry="5"/><ellipse cx="31" cy="73" rx="4" ry="3"/><ellipse cx="88" cy="76" rx="4" ry="3"/><ellipse cx="124" cy="73" rx="6" ry="5"/><circle cx="56" cy="34" r="2.500"/><circle cx="117" cy="31" r="3"/></g><g fill="none" stroke="#FFD9B8" stroke-width="3" stroke-linecap="round"><path d="M36 53q6 5 13 0M95 59q7 5 15-1M57 73q5 4 10 0"/></g><g fill="#FFFFFF" fill-opacity=".72" stroke="#FFFFFF" stroke-width="2.500"><circle cx="24" cy="26" r="17"/><circle cx="50" cy="14" r="12"/><circle cx="12" cy="48" r="9"/><circle cx="68" cy="24" r="7"/><circle cx="140" cy="90" r="15"/><circle cx="119" cy="103" r="10"/><circle cx="152" cy="68" r="7"/></g><g fill="#FFFFFF"><circle cx="18" cy="20" r="4.500"/><circle cx="46" cy="10" r="3"/><circle cx="135" cy="84" r="4"/></g></svg>
+      </div>
+      <p class="dica" id="dica-lavar" aria-hidden="true">Role para lavar</p>
+    </div>
+  </section>
+
+  <!-- ===================== CUIDADOS ===================== -->
+  <section class="cuidado" id="cuidado">
+    <div class="vitrine">
+      <figure class="quadro" id="quadro">
+        <img src="img/fotos/cao-margaridas.webp" width="667" height="889" loading="lazy" alt="Cachorro branco e caramelo, sentado e sorridente, com bandana azul de margaridas">
+        <svg class="guia" aria-hidden="true"><line x1="0" y1="0" x2="0" y2="0"/></svg>
+        <span class="ponto" aria-hidden="true"></span>
+        <span class="lupa" aria-hidden="true"><i class="efeito"></i></span>
+      </figure>
+    </div>
+    <div class="lista">
+      <h2>Do focinho à patinha</h2>
+      <p>Escolha um cuidado e veja de perto onde ele acontece.</p>
+      <div class="opcoes" role="group" aria-label="Cuidados">
+        <button type="button" data-cuidado="banho" data-som="splash" aria-pressed="true"><b>Banho e tosa</b><span>Pelo limpo, seco e aparado, com aquele cheirinho bom.</span></button>
+        <button type="button" data-cuidado="higienica" data-som="tesoura" aria-pressed="false"><b>Tosa higiênica</b><span>Apara só onde precisa, para o pet ficar limpo por mais tempo.</span></button>
+        <button type="button" data-cuidado="hidratacao" data-som="brilho" aria-pressed="false"><b>Hidratação</b><span>Pelo macio, com brilho e mais fácil de escovar.</span></button>
+        <button type="button" data-cuidado="unha" data-som="tec" aria-pressed="false"><b>Corte de unha</b><span>No tamanho certo, para caminhar com conforto.</span></button>
+        <button type="button" data-cuidado="ouvido" data-som="bolha" aria-pressed="false"><b>Limpeza de ouvido</b><span>Feita com delicadeza, para tirar cera e sujeira.</span></button>
+      </div>
+      <p class="descricao" id="descricao" aria-live="polite"></p>
+      <a class="btn" id="cta-cuidado" data-som="clique" target="_blank" rel="noopener" href="https://wa.me/5551998441026?text=Ol%C3%A1!%20Quero%20saber%20sobre%20banho%20e%20tosa."><span>Perguntar sobre banho e tosa</span></a>
+    </div>
+  </section>
+
+  <!-- ===================== PROPÓSITO ===================== -->
+  <section class="proposito" id="proposito">
+    <div class="varal-mimos" id="mimos" aria-hidden="true"></div>
+    <p class="mimo-frase">E antes de ir embora, o toque final: laços e bandanas.</p>
+    <div class="proposito-texto">
+      <h2>Trabalho com propósito</h2>
+      <p>Somos cristãos, e a nossa fé entra com a gente no trabalho. Cada animal é criação de Deus, e cuidar bem dele é o nosso jeito de servir: com amor, honestidade e paciência, também quando ninguém está olhando.</p>
+    </div>
+    <figure class="versiculo">
+      <blockquote>“O justo olha pela vida dos seus animais.”</blockquote>
+      <figcaption>Provérbios 12:10</figcaption>
+    </figure>
+    <svg class="horizonte" id="horizonte" viewBox="0 0 1440 520" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <g class="sol"><circle cx="720" cy="400" r="330" fill="#7A3E45"/><circle cx="720" cy="400" r="265" fill="#B9605F"/><circle cx="720" cy="400" r="200" fill="#F6B581"/></g>
+      <path d="M0 440c240-56 470-70 720-66s500 20 720 60v90H0z" fill="#3F1B22"/>
+      <g fill="#3F1B22">
+        <circle cx="646" cy="258" r="34"/>
+        <path d="M636 286h22l4 20h-30z"/>
+        <path d="M588 394c-4-54 14-90 46-96q14 8 28 0c34 6 54 42 50 96z"/>
+        <path d="M694 312c34 8 72 30 100 58l-14 18c-28-20-58-34-88-38z"/>
+        <path d="M748 392c-10-30-6-62 22-76h38c30 14 36 46 26 76z"/>
+        <circle cx="789" cy="294" r="32"/>
+        <path d="M766 270c-24-10-40 8-34 40 3 18 22 18 28-4zM812 270c24-10 40 8 34 40-3 18-22 18-28-4z"/>
+        <path class="rabo-sombra" d="M826 382c30 4 46-16 42-42" fill="none" stroke="#3F1B22" stroke-width="13" stroke-linecap="round"/>
+      </g>
+    </svg>
+  </section>
+
+  <!-- corte de tesoura entre propósito e fotos -->
+  <div class="corte" id="corte" aria-hidden="true">
+    <canvas></canvas>
+    <svg class="tesoura" id="tesoura" viewBox="0 0 160 100">
+      <g class="lamina cima"><path d="M78 50L152 38q8 4 2 9L80 58z" fill="#E9E3DC"/><path d="M80 50L42 34" stroke="#E9E3DC" stroke-width="9" stroke-linecap="round"/><ellipse cx="26" cy="28" rx="20" ry="15" fill="none" stroke="#DE8292" stroke-width="10"/></g>
+      <g class="lamina baixo"><path d="M78 50l74 12q8-4 2-9L80 42z" fill="#C9C0B8"/><path d="M80 50L42 66" stroke="#C9C0B8" stroke-width="9" stroke-linecap="round"/><ellipse cx="26" cy="72" rx="20" ry="15" fill="none" stroke="#F6B581" stroke-width="10"/></g>
+      <circle cx="80" cy="50" r="6" fill="#5B2C35"/>
+    </svg>
+  </div>
+
+  <!-- ===================== FOTOS (varal) ===================== -->
+  <section class="fotos" id="fotos" aria-labelledby="titulo-fotos">
+    <div class="fixo">
+      <div class="fotos-topo">
+        <h2 id="titulo-fotos">Prontos para a foto</h2>
+        <p>Clientes de quatro patas, do jeitinho que saíram daqui. Toque numa foto para ver de perto.</p>
+      </div>
+      <div class="varal">
+        <ul class="pendurados" id="pendurados">
+          <li class="peca"><button type="button" class="polaroid" data-som="foto"><img src="img/fotos/cao-margaridas.webp" width="667" height="889" loading="lazy" alt="Cachorro branco e caramelo sorrindo, com bandana azul de margaridas"><span>Margaridas no pescoço, sorriso no rosto</span></button></li>
+          <li class="peca"><button type="button" class="polaroid" data-som="foto"><img src="img/fotos/gato-flores.webp" width="678" height="904" loading="lazy" alt="Gato persa creme com três enfeites de flores verdes na testa"><span>Florzinhas verdes e cara de chefe</span></button></li>
+          <li class="peca"><button type="button" class="polaroid" data-som="foto"><img src="img/fotos/cao-espacial.webp" width="655" height="873" loading="lazy" alt="Cachorro pequeno de focinho curto, de boca aberta, com bandana azul de astronautas"><span>Sorrisão de bandana espacial</span></button></li>
+          <li class="peca"><button type="button" class="polaroid" data-som="foto"><img src="img/fotos/gata-borboletas.webp" width="659" height="878" loading="lazy" alt="Gato persa cinza e dourado com enfeites de borboletas rosa na cabeça"><span>Borboletas rosa e olhar de respeito</span></button></li>
+          <li class="peca"><button type="button" class="polaroid" data-som="foto"><img src="img/fotos/cao-morango.webp" width="661" height="882" loading="lazy" alt="Cachorro preto, branco e caramelo com bandana de morangos e um enfeite de ossinho vermelho"><span>Bandana de morango e ossinho na testa</span></button></li>
+          <li class="peca"><button type="button" class="polaroid" data-som="foto"><img src="img/fotos/spitz-gamer.webp" width="676" height="902" loading="lazy" alt="Spitz alemão claro e volumoso sorrindo, com bandana azul"><span>Uma nuvem de pelo bem penteada</span></button></li>
+          <li class="peca convite"><a class="polaroid" data-som="brinquedo" target="_blank" rel="noopener" href="https://wa.me/5551998441026?text=Ol%C3%A1!%20Quero%20ver%20meu%20pet%20lindo%20assim%20tamb%C3%A9m.%20Quero%20agendar."><svg viewBox="-24 -22 48 46" aria-hidden="true"><use href="#pata"/></svg><b>O próximo pode ser o seu</b><span>Chamar no WhatsApp</span></a></li>
+        </ul>
+      </div>
+      <div class="andamento" aria-hidden="true"><i id="andamento"></i></div>
+    </div>
+  </section>
+
+  <!-- secador entre fotos e final -->
+  <div class="vento" id="vento" aria-hidden="true">
+    <canvas></canvas>
+    <svg class="secador" id="secador" viewBox="0 0 220 160">
+      <path d="M92 96l-16 56q-2 8 8 8h24q9 0 10-8l8-56z" fill="#5B2C35"/>
+      <rect x="92" y="112" width="12" height="20" rx="5" fill="#F6B581" transform="rotate(14 98 122)"/>
+      <path d="M24 36q0-28 62-28h56q26 6 40 16v66q-14 10-40 16H86q-62 0-62-28z" fill="#DE8292"/>
+      <path d="M180 24h28q8 0 8 8v50q0 8-8 8h-28z" fill="#5B2C35"/>
+      <circle cx="70" cy="56" r="30" fill="#F9DADC"/><g stroke="#DE8292" stroke-width="6" stroke-linecap="round"><path d="M52 46h36M48 57h44M52 68h36"/></g>
+      <path d="M96 22q46-4 74 6" stroke="#fff" stroke-width="6" stroke-linecap="round" fill="none" opacity=".55"/>
+    </svg>
+  </div>
+
+  <!-- ===================== CHAMADA FINAL ===================== -->
+  <section class="final" id="final">
+    <h2>Seu pet vai amar voltar</h2>
+    <p>Venha nos conhecer no Lago Azul ou mande um oi. Vai ser um prazer receber vocês.</p>
+    <div class="acoes centro">
+      <a class="btn grande" data-som="brinquedo" target="_blank" rel="noopener" href="https://wa.me/5551998441026?text=Ol%C3%A1!%20Conheci%20a%20Patinhas%20Cheirosas%20pelo%20site%20e%20gostaria%20de%20saber%20mais."><span>Conversar no WhatsApp</span><svg viewBox="-24 -22 48 46" aria-hidden="true"><use href="#pata"/></svg></a>
+      <a class="btn claro grande" data-som="clique" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Rua+Holanda%2C+221%2C+Lago+Azul%2C+Est%C3%A2ncia+Velha+-+RS"><span>Ver como chegar</span></a>
+    </div>
+    <div class="espiando" id="espiando"></div>
+  </section>
+</main>
+
+<footer>
+  <p class="assinatura">Patinhas Cheirosas</p>
+  <address>Rua Holanda, 221, Lago Azul<br>Estância Velha/RS</address>
+  <!-- HORÁRIO PROVISÓRIO: confirmar com o petshop (horário e dias) antes de publicar -->
+  <p>Das 8h às 12h e das 14h às 18h<br><a href="tel:+5551998441026">(51) 99844-1026</a></p>
+</footer>
+
+<dialog class="ampliada" id="ampliada" aria-label="Foto ampliada">
+  <figure><img src="" alt=""><figcaption></figcaption></figure>
+  <div class="acoes centro">
+    <a class="btn" data-som="clique" target="_blank" rel="noopener" href="https://wa.me/5551998441026?text=Ol%C3%A1!%20Vi%20as%20fotos%20no%20site%20e%20quero%20um%20banho%20assim%20para%20o%20meu%20pet."><span>Quero um banho assim</span></a>
+    <button type="button" class="btn claro" data-som="bolha" data-fechar><span>Fechar</span></button>
+  </div>
+</dialog>
+
+<script src="js/latidos.js"></script>
+<script src="js/som.js"></script>
+<script src="js/pagina.js"></script>
+<script src="js/bichos.js"></script>
+<script src="js/abertura.js"></script>
+<script src="js/transicoes.js"></script>
+</body>
+</html>
